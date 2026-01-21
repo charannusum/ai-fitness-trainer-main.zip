@@ -209,8 +209,8 @@ Advanced pose correction system with feedback animation
 
 Contact
 
-For any queries, contact: 6303048434
+For any queries, contact: 7569659677
 
-Email: sivavarma2555@gmail.com
+Email: charannusum@gmail.com 
 
-GitHub: siva2555
+GitHub: charannusum
